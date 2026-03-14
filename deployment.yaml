@@ -13,7 +13,14 @@ spec:
         app: flask-app
     spec:
       containers:
+<<<<<<< HEAD
         - name: flask-app
           image: your-dockerhub-username/flask-app:latest
           ports:
             - containerPort: 80
+=======
+      - name: flask-app
+        image: ovodom/flask-app:latest
+        ports:
+        - containerPort: 5000
+>>>>>>> 78ad2c628151343e7cfe2140c388b980f94832fd

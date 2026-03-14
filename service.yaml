@@ -7,6 +7,13 @@ spec:
   selector:
     app: flask-app
   ports:
+<<<<<<< HEAD
     - protocol: TCP
       port: 80
       targetPort: 80
+=======
+  - protocol: TCP
+    port: 80        # inside cluster
+    targetPort: 5000
+    nodePort: 30007 # exposed to EC2 public IP
+>>>>>>> 78ad2c628151343e7cfe2140c388b980f94832fd
